@@ -22,6 +22,6 @@
     2. hamanishi
     3. 
 3.
-    1. yokot00619
+    1. takizukakotaro
     2. 
     3. 
