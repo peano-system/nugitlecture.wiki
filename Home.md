@@ -4,8 +4,8 @@
 
 ## [平成３１年度名古屋大学理系](http://www.nagoya-u.ac.jp/admission/upload_images/06%20H31%20sugakurikakei-mondai.pdf)の担当者
 
-1. あああ
-2. いいい
+1.
+2.
 3. 
 4. 
 
