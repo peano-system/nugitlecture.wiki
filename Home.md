@@ -4,10 +4,10 @@
 
 ## [平成３１年度名古屋大学理系](http://www.nagoya-u.ac.jp/admission/upload_images/06%20H31%20sugakurikakei-mondai.pdf)の担当者
 
-1.  1. YutaM0617
+1.  1.YutaM0617
     2.
     3.
-2.  1.
+2.  1. SimizuTakasi
     2.
     3.
 3. 
