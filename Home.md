@@ -4,15 +4,13 @@
 
 ## [平成３１年度名古屋大学理系](http://www.nagoya-u.ac.jp/admission/upload_images/06%20H31%20sugakurikakei-mondai.pdf)の担当者
 
-1.  1.
-    2.
-    3.
+1.
 2.
 3. 
     1. k-tani-human
     2. doi-j.
-4.  1.
-    2.
+4.  1. s-sugihara
+    2. ttt-takano
     3.
     4.
 
