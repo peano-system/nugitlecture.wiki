@@ -13,7 +13,7 @@
 
 1. hatanoka, KNagasaku, jmiyashita05
 2. 
-    1. MasatakaHamada
+    1. [MasatakaHamada](https://github.com/MasatakaHamada)
     2. 
     3. 
 3.
