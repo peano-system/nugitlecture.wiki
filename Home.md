@@ -7,7 +7,7 @@
 1.  1. YutaM0617
     2.
     3.
-2.  1.YusukeYokoyama
+2.  1. YusukeYokoyama
     2.
     3.
 3. 
