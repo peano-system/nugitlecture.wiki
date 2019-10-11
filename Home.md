@@ -12,7 +12,7 @@
     3.
 3. 
     1. k-tani-human
-    2. doi-j.
+    2. doi-j.yokot00619
 4.  1. s-sugihara
     2. ttt-takano
     3.
@@ -26,6 +26,6 @@
     2. hamanishi
     3. 
 3.
-    1. yokot00619,takizukakotaro
+    1. takizukakotaro
     2. nakao-stack
     3. TakahideH
