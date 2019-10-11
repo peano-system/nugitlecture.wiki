@@ -8,7 +8,7 @@
     2.
     3.
 2.  1. YusukeYokoyama
-    2.
+    2. [MatsuyamaSota](https://github.com/MatsuyamaSota)
     3.
 3. 
     1. k-tani-human
