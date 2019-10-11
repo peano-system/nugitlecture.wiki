@@ -1,3 +1,16 @@
 # 担当表
 
+大学入試問題の過去問を作成する担当者を決める
 
+## [平成３１年度名古屋大学理系](http://www.nagoya-u.ac.jp/admission/upload_images/06%20H31%20sugakurikakei-mondai.pdf)の担当者
+
+1.  
+2. 
+3. 
+4. 
+
+## [平成３１年度名古屋大学文系](http://www.nagoya-u.ac.jp/admission/upload_images/05%20H31%20sugakubunkakei-mondai.pdf)の担当者
+
+1.
+2.
+3.
