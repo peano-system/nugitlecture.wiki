@@ -19,6 +19,6 @@
     2. 
     3. 
 3.
-    1. hamanishi
+    1. hamanishi, yokot00619
     2. 
     3. 
