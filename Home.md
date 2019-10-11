@@ -7,6 +7,8 @@
 1.
 2.
 3. 
+    1. k-tani-human
+    2. 
 4. 
 
 ## [平成３１年度名古屋大学文系](http://www.nagoya-u.ac.jp/admission/upload_images/05%20H31%20sugakubunkakei-mondai.pdf)の担当者
