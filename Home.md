@@ -16,7 +16,7 @@
 4.  1. s-sugihara
     2. ttt-takano
     3. FulminicAcid
-    4.
+    4. sujkdkm
 
 ## [平成３１年度名古屋大学文系](http://www.nagoya-u.ac.jp/admission/upload_images/05%20H31%20sugakubunkakei-mondai.pdf)の担当者
 
