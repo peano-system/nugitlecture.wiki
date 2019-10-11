@@ -7,7 +7,7 @@
 1.  1.YutaM0617
     2.
     3.
-2.  1.FulminicAcid
+2.  1.
     2.
     3.
 3. 
@@ -26,6 +26,6 @@
     2. hamanishi
     3. 
 3.
-    1. yokot00619
+    1. yokot00619,takizukakotaro
     2. 
     3. 
