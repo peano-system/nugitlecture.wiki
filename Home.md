@@ -8,7 +8,7 @@
 2.
 3. 
     1. k-tani-human
-    2. 
+    2. doi-j.
 4. 
 
 ## [平成３１年度名古屋大学文系](http://www.nagoya-u.ac.jp/admission/upload_images/05%20H31%20sugakubunkakei-mondai.pdf)の担当者
@@ -16,9 +16,9 @@
 1. hatanoka, KNagasaku, jmiyashita05, Takahumitsukazaki
 2. 
     1. [MasatakaHamada](https://github.com/MasatakaHamada)
-    2. TakahideH
+    2. hamanishi
     3. 
 3.
-    1. hamanishi, yokot00619
+    1. 
     2. 
     3. 
