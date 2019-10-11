@@ -22,6 +22,6 @@
     2. hamanishi
     3. 
 3.
-    1. YusukeYokoyama
+    1. yokot00619
     2. 
     3. 
