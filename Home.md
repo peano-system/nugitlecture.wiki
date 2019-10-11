@@ -14,9 +14,9 @@
 1. hatanoka, KNagasaku, jmiyashita05, Takahumitsukazaki
 2. 
     1. [MasatakaHamada](https://github.com/MasatakaHamada)
-    2. 
+    2. hamanishi
     3. 
 3.
-    1. yokot00619
+    1. 
     2. 
     3. 
