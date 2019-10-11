@@ -11,7 +11,9 @@
 
 ## [平成３１年度名古屋大学文系](http://www.nagoya-u.ac.jp/admission/upload_images/05%20H31%20sugakubunkakei-mondai.pdf)の担当者
 
-1.hatanoka, KNagasaku, jmiyashita05
-
-2.
-3.
+1. hatanoka, KNagasaku, jmiyashita05
+2. 
+    1. 
+    2. 
+    3. 
+3. 
