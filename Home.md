@@ -7,7 +7,9 @@
 1.  1.
     2.
     3.
-2.
+2.  1.
+    2.
+    3.
 3. 
     1. k-tani-human
     2. doi-j.
@@ -24,6 +26,6 @@
     2. hamanishi
     3. 
 3.
-    1. YusukeYokoyama
+    1. 
     2. 
     3. 
