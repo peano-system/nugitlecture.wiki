@@ -22,6 +22,6 @@
     2. hamanishi
     3. 
 3.
-    1. 
+    1. YusukeYokoyama
     2. 
     3. 
