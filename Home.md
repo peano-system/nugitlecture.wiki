@@ -23,9 +23,9 @@
 1. hatanoka, KNagasaku, jmiyashita05, Takahumitsukazaki
 2. 
     1. [MasatakaHamada](https://github.com/MasatakaHamada)
-    2. hamanishi
+    2. 
     3. Simizu Takasi
 3.
-    1. takizukakotaro
+    1. takizukakotaro, hamanishi
     2. nakao-stack
     3. TakahideH
