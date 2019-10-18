@@ -12,7 +12,8 @@
     3. [irtfrm](https://github.com/irtfrm)
 3. 
     1. k-tani-human
-    2. doi-j.yokot00619
+    2. doi-j.yokot00619.Wtaj
+    
 4.  1. s-sugihara
     2. ttt-takano
     3. FulminicAcid
