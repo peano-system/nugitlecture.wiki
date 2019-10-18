@@ -24,7 +24,7 @@
 1. hatanoka, KNagasaku, jmiyashita05, Takahumitsukazaki
 2. 
     1. [MasatakaHamada](https://github.com/MasatakaHamada)：解答作成済み（[mhamada.tex](https://github.com/peano-system/nugitlecture/blob/mhamada-branch/mhamada/mhamada.tex)）
-    2. Gomi :解答作成済み
+    2. Gomi :解答作成済み([bunkei2_2.tex](https://github.com/peano-system/nugitlecture/blob/Bunkei2_2/bunkei2_2.tex))
     3. Simizu Takasi
 3.
     1. takizukakotaro, hamanishi
