@@ -23,7 +23,7 @@
 
 1. hatanoka, KNagasaku, jmiyashita05, Takahumitsukazaki
 2. 
-    1. [MasatakaHamada](https://github.com/MasatakaHamada)
+    1. [MasatakaHamada](https://github.com/MasatakaHamada)：解答作成済み（[mhamada.tex](https://github.com/peano-system/nugitlecture/blob/mhamada-branch/mhamada/mhamada.tex)）
     2. Gomi
     3. Simizu Takasi
 3.
