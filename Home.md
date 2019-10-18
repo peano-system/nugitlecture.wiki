@@ -6,7 +6,7 @@
 
 1.  1. YutaM0617
     2. kentaUeshima
-    3.
+    3. inagakimasato
 2.  1. YusukeYokoyama
     2. [MatsuyamaSota](https://github.com/MatsuyamaSota)
     3. [irtfrm](https://github.com/irtfrm)
