@@ -8,7 +8,7 @@
     2. kentaUeshima
     3. inagakimasato
 2.  1. YusukeYokoyama
-    2. [MatsuyamaSota](https://github.com/MatsuyamaSota)
+    2. [MatsuyamaSota](https://github.com/MatsuyamaSota): 解答作成済み([KakomonRikei_MatsuyamaSota.tex](https://github.com/peano-system/nugitlecture/blob/MatsuyamaSota/KakomonRikei_MatsuyamaSota.tex))
     3. [irtfrm](https://github.com/irtfrm)
 3. 
     1. k-tani-human
