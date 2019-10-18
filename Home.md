@@ -30,3 +30,8 @@
     1. takizukakotaro, hamanishi
     2. nakao-stack
     3. TakahideH
+
+
+# ファイルの統合・CI/CD設定担当
+
+1. 田中健策 
